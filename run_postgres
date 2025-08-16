@@ -1,0 +1,1 @@
+/home/jh/.asdf/installs/postgres/17.6/bin/pg_ctl -D /home/jh/.asdf/installs/postgres/17.6/data -l logfile start
