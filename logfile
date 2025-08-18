@@ -15,3 +15,32 @@
 2025-08-16 16:08:04.416 CDT [126897] LOG:  checkpoint complete: wrote 6 buffers (0.0%); 0 WAL file(s) added, 0 removed, 0 recycled; write=0.502 s, sync=0.010 s, total=0.522 s; sync files=4, longest=0.009 s, average=0.003 s; distance=23 kB, estimate=3326 kB; lsn=0/199A728, redo lsn=0/199A6D0
 2025-08-16 16:23:03.683 CDT [126897] LOG:  checkpoint starting: time
 2025-08-16 16:23:04.106 CDT [126897] LOG:  checkpoint complete: wrote 5 buffers (0.0%); 0 WAL file(s) added, 0 removed, 0 recycled; write=0.401 s, sync=0.012 s, total=0.424 s; sync files=4, longest=0.010 s, average=0.003 s; distance=9 kB, estimate=2994 kB; lsn=0/199CE80, redo lsn=0/199CE28
+2025-08-16 21:50:36.713 CDT [126896] LOG:  received smart shutdown request
+2025-08-16 21:50:36.715 CDT [143574] FATAL:  terminating connection due to administrator command
+2025-08-16 21:50:36.715 CDT [143572] FATAL:  terminating connection due to administrator command
+2025-08-16 21:50:36.716 CDT [143575] FATAL:  terminating connection due to administrator command
+2025-08-16 21:50:36.716 CDT [143576] FATAL:  terminating connection due to administrator command
+2025-08-16 21:50:36.716 CDT [138541] FATAL:  terminating connection due to administrator command
+2025-08-16 21:50:36.716 CDT [138541] LOG:  could not send data to client: Broken pipe
+2025-08-16 21:50:36.716 CDT [143577] FATAL:  terminating connection due to administrator command
+2025-08-16 21:50:36.717 CDT [143573] FATAL:  terminating connection due to administrator command
+2025-08-16 21:50:36.717 CDT [143579] FATAL:  terminating connection due to administrator command
+2025-08-16 21:50:36.718 CDT [143578] FATAL:  terminating connection due to administrator command
+2025-08-16 21:50:36.718 CDT [143580] FATAL:  terminating connection due to administrator command
+2025-08-16 21:50:36.718 CDT [143581] FATAL:  terminating connection due to administrator command
+2025-08-16 21:50:36.721 CDT [126896] LOG:  background worker "logical replication launcher" (PID 126902) exited with exit code 1
+2025-08-16 21:50:36.726 CDT [126897] LOG:  shutting down
+2025-08-16 21:50:36.793 CDT [126897] LOG:  checkpoint starting: shutdown immediate
+2025-08-16 21:50:36.804 CDT [126897] LOG:  checkpoint complete: wrote 0 buffers (0.0%); 0 WAL file(s) added, 0 removed, 0 recycled; write=0.001 s, sync=0.001 s, total=0.078 s; sync files=0, longest=0.000 s, average=0.000 s; distance=0 kB, estimate=2695 kB; lsn=0/199CF30, redo lsn=0/199CF30
+2025-08-16 21:50:36.813 CDT [126896] LOG:  database system is shut down
+2025-08-17 19:41:50.192 CDT [7530] LOG:  starting PostgreSQL 17.6 on x86_64-pc-linux-gnu, compiled by gcc (GCC) 15.2.1 20250813, 64-bit
+2025-08-17 19:41:50.193 CDT [7530] LOG:  listening on IPv6 address "::1", port 5432
+2025-08-17 19:41:50.193 CDT [7530] LOG:  listening on IPv4 address "127.0.0.1", port 5432
+2025-08-17 19:41:50.194 CDT [7530] LOG:  listening on Unix socket "/tmp/.s.PGSQL.5432"
+2025-08-17 19:41:50.197 CDT [7533] LOG:  database system was shut down at 2025-08-16 21:50:36 CDT
+2025-08-17 19:41:50.201 CDT [7530] LOG:  database system is ready to accept connections
+2025-08-17 19:46:50.264 CDT [7531] LOG:  checkpoint starting: time
+2025-08-17 19:46:50.689 CDT [7531] LOG:  checkpoint complete: wrote 7 buffers (0.0%); 0 WAL file(s) added, 0 removed, 0 recycled; write=0.402 s, sync=0.011 s, total=0.425 s; sync files=6, longest=0.009 s, average=0.002 s; distance=2 kB, estimate=2 kB; lsn=0/199D930, redo lsn=0/199D8D8
+2025-08-17 20:16:51.060 CDT [7531] LOG:  checkpoint starting: time
+2025-08-17 20:16:51.282 CDT [7531] LOG:  checkpoint complete: wrote 3 buffers (0.0%); 0 WAL file(s) added, 0 removed, 0 recycled; write=0.201 s, sync=0.010 s, total=0.223 s; sync files=3, longest=0.009 s, average=0.004 s; distance=2 kB, estimate=2 kB; lsn=0/199E3F8, redo lsn=0/199E3A0
+2025-08-17 20:19:12.559 CDT [16831] FATAL:  role "jh" does not exist
