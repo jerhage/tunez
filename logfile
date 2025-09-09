@@ -100,3 +100,34 @@
 2025-08-21 19:31:09.430 CDT [5802] LOG:  checkpoint complete: wrote 10 buffers (0.1%); 0 WAL file(s) added, 0 removed, 0 recycled; write=0.703 s, sync=0.012 s, total=0.727 s; sync files=7, longest=0.009 s, average=0.002 s; distance=7 kB, estimate=7 kB; lsn=0/19D4DB8, redo lsn=0/19D4D60
 2025-08-21 19:36:08.436 CDT [5802] LOG:  checkpoint starting: time
 2025-08-21 19:36:10.665 CDT [5802] LOG:  checkpoint complete: wrote 23 buffers (0.1%); 0 WAL file(s) added, 0 removed, 0 recycled; write=2.204 s, sync=0.014 s, total=2.230 s; sync files=15, longest=0.008 s, average=0.001 s; distance=63 kB, estimate=63 kB; lsn=0/19E4C90, redo lsn=0/19E4C38
+2025-08-21 20:11:33.256 CDT [5801] LOG:  received smart shutdown request
+2025-08-21 20:11:33.258 CDT [6791] FATAL:  terminating connection due to administrator command
+2025-08-21 20:11:33.258 CDT [7296] FATAL:  terminating connection due to administrator command
+2025-08-21 20:11:33.258 CDT [7298] FATAL:  terminating connection due to administrator command
+2025-08-21 20:11:33.258 CDT [6791] LOG:  could not send data to client: Broken pipe
+2025-08-21 20:11:33.258 CDT [7300] FATAL:  terminating connection due to administrator command
+2025-08-21 20:11:33.258 CDT [7299] FATAL:  terminating connection due to administrator command
+2025-08-21 20:11:33.258 CDT [7301] FATAL:  terminating connection due to administrator command
+2025-08-21 20:11:33.258 CDT [7304] FATAL:  terminating connection due to administrator command
+2025-08-21 20:11:33.258 CDT [7303] FATAL:  terminating connection due to administrator command
+2025-08-21 20:11:33.258 CDT [7302] FATAL:  terminating connection due to administrator command
+2025-08-21 20:11:33.259 CDT [7305] FATAL:  terminating connection due to administrator command
+2025-08-21 20:11:33.259 CDT [7297] FATAL:  terminating connection due to administrator command
+2025-08-21 20:11:33.265 CDT [5801] LOG:  background worker "logical replication launcher" (PID 5807) exited with exit code 1
+2025-08-21 20:11:33.265 CDT [5802] LOG:  shutting down
+2025-08-21 20:11:33.266 CDT [5802] LOG:  checkpoint starting: shutdown immediate
+2025-08-21 20:11:33.276 CDT [5802] LOG:  checkpoint complete: wrote 3 buffers (0.0%); 0 WAL file(s) added, 0 removed, 0 recycled; write=0.001 s, sync=0.003 s, total=0.011 s; sync files=2, longest=0.002 s, average=0.002 s; distance=0 kB, estimate=57 kB; lsn=0/19E4D40, redo lsn=0/19E4D40
+2025-08-21 20:11:33.282 CDT [5801] LOG:  database system is shut down
+2025-09-09 12:32:31.693 CDT [9332] LOG:  starting PostgreSQL 17.6 on x86_64-pc-linux-gnu, compiled by gcc (GCC) 15.2.1 20250813, 64-bit
+2025-09-09 12:32:31.694 CDT [9332] LOG:  listening on IPv6 address "::1", port 5432
+2025-09-09 12:32:31.694 CDT [9332] LOG:  listening on IPv4 address "127.0.0.1", port 5432
+2025-09-09 12:32:31.695 CDT [9332] LOG:  listening on Unix socket "/tmp/.s.PGSQL.5432"
+2025-09-09 12:32:31.699 CDT [9335] LOG:  database system was shut down at 2025-08-21 20:11:33 CDT
+2025-09-09 12:32:31.702 CDT [9332] LOG:  database system is ready to accept connections
+2025-09-09 12:37:31.701 CDT [9333] LOG:  checkpoint starting: time
+2025-09-09 12:37:31.714 CDT [9333] LOG:  checkpoint complete: wrote 3 buffers (0.0%); 0 WAL file(s) added, 0 removed, 0 recycled; write=0.001 s, sync=0.002 s, total=0.014 s; sync files=2, longest=0.001 s, average=0.001 s; distance=0 kB, estimate=0 kB; lsn=0/19E4E48, redo lsn=0/19E4DF0
+2025-09-09 12:44:47.497 CDT [11597] ERROR:  duplicate key value violates unique constraint "albums_unique_album_names_per_artist_index"
+2025-09-09 12:44:47.497 CDT [11597] DETAIL:  Key (name, artist_id)=(What, e0382388-0532-4963-9542-533d0bec2a9d) already exists.
+2025-09-09 12:44:47.497 CDT [11597] STATEMENT:  INSERT INTO "albums" ("id","name","artist_id","year_released","cover_image_url","inserted_at","updated_at") VALUES ($1,$2,$3,$4,$5,$6,$7) RETURNING "updated_at","inserted_at","cover_image_url","year_released","artist_id","name","id"
+2025-09-09 12:47:31.842 CDT [9333] LOG:  checkpoint starting: time
+2025-09-09 12:47:33.878 CDT [9333] LOG:  checkpoint complete: wrote 21 buffers (0.1%); 0 WAL file(s) added, 0 removed, 0 recycled; write=2.007 s, sync=0.019 s, total=2.037 s; sync files=21, longest=0.009 s, average=0.001 s; distance=77 kB, estimate=77 kB; lsn=0/19F83A8, redo lsn=0/19F8318
